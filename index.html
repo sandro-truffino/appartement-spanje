@@ -30,6 +30,9 @@ a{color:#26231E}a:hover{color:#7A5B26}
 .am svg{width:22px;height:22px;flex:none;fill:none;stroke:#7A5B26;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
 .card-img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;object-position:center 35%}
 .card-t{font-family:'Cormorant Garamond',serif;font-size:30px;line-height:1.15;letter-spacing:.04em;text-transform:uppercase;margin:22px 0 12px}
+.lk{color:#7A5B26;font-weight:700;text-decoration:none;padding:0 2px;background:linear-gradient(#EBD3A6,#EBD3A6) 0 100%/100% .36em no-repeat;transition:background-size .2s ease,color .2s ease}
+.lk::after{content:"↗";font-size:.72em;margin-left:3px;font-weight:600}
+.lk:hover{background-size:100% 100%;color:#26231E}
 .it{margin:0 0 12px;font-size:15px;color:#4A443B;line-height:1.7}
 .ar{background:none;border:1.5px solid #26231E;padding:0;width:58px;height:58px;display:flex;align-items:center;justify-content:center;cursor:pointer;color:#26231E}
 .ar:hover{background:#26231E;color:#fff}
@@ -57,7 +60,7 @@ a{color:#26231E}a:hover{color:#7A5B26}
 <div style="position:relative;height:100%;box-sizing:border-box;padding:28px clamp(20px,4vw,48px);display:flex;flex-direction:column;align-items:center;justify-content:space-between;text-align:center">
 <div style="font-family:'Cormorant Garamond',serif;font-size:28px;letter-spacing:.06em">Appartement – San Pedro de Alcántara</div>
 <div>
-<div style="font-size:13px;letter-spacing:.2em;text-transform:uppercase;font-weight:600">Costa del Sol · net voorbij Marbella</div>
+<div style="font-size:13px;letter-spacing:.2em;text-transform:uppercase;font-weight:600">Costa del Sol · ten westen van Marbella</div>
 <h1 class="h2" style="font-size:clamp(44px,7.5vw,96px);font-weight:400;margin:18px 0 28px">Licht, ruimte en uitzicht</h1>
 <a href="#contact" style="display:inline-block;color:#fff;border:1px solid #fff;padding:12px 30px;font-size:14px;letter-spacing:.14em;text-transform:uppercase;text-decoration:none">Contact</a>
 </div>
@@ -77,10 +80,10 @@ a{color:#26231E}a:hover{color:#7A5B26}
 <div style="flex:1 1 380px;min-width:0">
 <h2 class="h2" style="font-size:clamp(36px,4.4vw,56px);margin-bottom:32px">Een verblijf met uitzicht op groen, bergen en zee</h2>
 <div style="display:flex;flex-wrap:wrap;gap:12px 40px;font-size:15px;font-weight:600;color:#26231E;margin-bottom:32px">
-<span>2 slaapkamers</span><span>2 badkamers</span><span>100 m²</span><span>4 tot 6 personen</span>
+<span>2 slaapkamers</span><span>2 badkamers</span><span>175 m²</span><span>4 tot 6 personen</span>
 </div>
 <p style="margin:0 0 18px;color:#4A443B;max-width:560px">Dit is ons appartement in San Pedro de Alcántara, net voorbij Marbella en Puerto Banús. Wij komen er zelf graag en soms verblijven er vrienden, familie of mensen die de winter in de zon doorbrengen.</p>
-<p style="margin:0;color:#4A443B;max-width:560px">Het ligt in een wit, rustig complex aan de rand van een golfbaan. Vanuit het glazen terras kijk je uit over het groen en de bergen, met in de verte de zee. Parkeren bij het complex is gratis.</p>
+<p style="margin:0;color:#4A443B;max-width:560px">Het ligt in een wit, rustig complex aan de rand van een golfbaan. Vanuit het terras kijk je uit over de golfbaan en de bergen, met in de verte de zee. Parkeren bij het complex is gratis op een afgesloten terrein.</p>
 </div>
 <div style="flex:0 1 320px;background:#FAF1E6;padding:32px;box-sizing:border-box">
 <div class="lbl">Interesse?</div>
@@ -103,13 +106,12 @@ a{color:#26231E}a:hover{color:#7A5B26}
 <h3 class="h2" style="font-size:36px;margin-bottom:12px">Voorzieningen</h3>
 <div style="overflow:hidden"><div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));column-gap:48px;margin-bottom:-1px">
 <div class="am"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 11v10M12 11c-1-4-5-5-8-3M12 11c1-4 5-5 8-3M12 11c-3-1-6 1-7 4M12 11c3-1 6 1 7 4"/></svg>Gratis parkeren</div>
-<div class="am"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 11v10M12 11c-1-4-5-5-8-3M12 11c1-4 5-5 8-3M12 11c-3-1-6 1-7 4M12 11c3-1 6 1 7 4"/></svg>Uitzicht op zee</div>
-<div class="am"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 11v10M12 11c-1-4-5-5-8-3M12 11c1-4 5-5 8-3M12 11c-3-1-6 1-7 4M12 11c3-1 6 1 7 4"/></svg>Uitzicht op bergen en groen</div>
-<div class="am"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 11v10M12 11c-1-4-5-5-8-3M12 11c1-4 5-5 8-3M12 11c-3-1-6 1-7 4M12 11c3-1 6 1 7 4"/></svg>Glazen terras</div>
+<div class="am"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 11v10M12 11c-1-4-5-5-8-3M12 11c1-4 5-5 8-3M12 11c-3-1-6 1-7 4M12 11c3-1 6 1 7 4"/></svg>Zicht op golfbaan &amp; bergen</div>
+<div class="am"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 11v10M12 11c-1-4-5-5-8-3M12 11c1-4 5-5 8-3M12 11c-3-1-6 1-7 4M12 11c3-1 6 1 7 4"/></svg>Overdekt terras met uitzicht op zee</div>
 <div class="am"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 11v10M12 11c-1-4-5-5-8-3M12 11c1-4 5-5 8-3M12 11c-3-1-6 1-7 4M12 11c3-1 6 1 7 4"/></svg>Ruime woonkamer met eethoek</div>
 <div class="am"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 11v10M12 11c-1-4-5-5-8-3M12 11c1-4 5-5 8-3M12 11c-3-1-6 1-7 4M12 11c3-1 6 1 7 4"/></svg>Slaapbank in de woonkamer</div>
-<div class="am"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 11v10M12 11c-1-4-5-5-8-3M12 11c1-4 5-5 8-3M12 11c-3-1-6 1-7 4M12 11c3-1 6 1 7 4"/></svg>Ingerichte keuken</div>
-<div class="am"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 11v10M12 11c-1-4-5-5-8-3M12 11c1-4 5-5 8-3M12 11c-3-1-6 1-7 4M12 11c3-1 6 1 7 4"/></svg>Wasmachine</div>
+<div class="am"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 11v10M12 11c-1-4-5-5-8-3M12 11c1-4 5-5 8-3M12 11c-3-1-6 1-7 4M12 11c3-1 6 1 7 4"/></svg>Volledig ingerichte keuken</div>
+<div class="am"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 11v10M12 11c-1-4-5-5-8-3M12 11c1-4 5-5 8-3M12 11c-3-1-6 1-7 4M12 11c3-1 6 1 7 4"/></svg>Wasmachine &amp; droger</div>
 <div class="am"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 11v10M12 11c-1-4-5-5-8-3M12 11c1-4 5-5 8-3M12 11c-3-1-6 1-7 4M12 11c3-1 6 1 7 4"/></svg>Vaatwasser</div>
 <div class="am"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 11v10M12 11c-1-4-5-5-8-3M12 11c1-4 5-5 8-3M12 11c-3-1-6 1-7 4M12 11c3-1 6 1 7 4"/></svg>Airco in de woonkamer</div>
 <div class="am"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 11v10M12 11c-1-4-5-5-8-3M12 11c1-4 5-5 8-3M12 11c-3-1-6 1-7 4M12 11c3-1 6 1 7 4"/></svg>Verwarming</div>
@@ -124,8 +126,8 @@ a{color:#26231E}a:hover{color:#7A5B26}
 <div style="display:flex;flex-wrap:wrap;gap:24px 56px;align-items:flex-end;justify-content:space-between;margin-bottom:32px">
 <div style="flex:1 1 420px;max-width:620px">
 <h2 class="h2" style="font-size:clamp(36px,3.8vw,48px);margin-bottom:24px">Een kijkje in het appartement</h2>
-<p style="margin:0 0 16px;color:#4A443B;font-size:15px">Het appartement is 100 m² groot. In de ruime, lichte woonkamer vind je een zithoek en een eettafel bij het raam. De keuken is compleet ingericht en op de slaapbank in de woonkamer is plek voor extra gasten.</p>
-<p style="margin:0;color:#4A443B;font-size:15px">Er zijn twee rustige slaapkamers en twee badkamers, allebei met een douche. Op het glazen terras zit je lekker in de zon, met stoelen, een tafeltje en uitzicht over het groen en de bergen.</p>
+<p style="margin:0 0 16px;color:#4A443B;font-size:15px">Het appartement is 175 m² groot. In de ruime, lichte woonkamer vind je een zithoek en een eettafel bij het raam. De keuken is compleet ingericht en op de slaapbank in de woonkamer is plek voor extra gasten.</p>
+<p style="margin:0;color:#4A443B;font-size:15px">Er zijn twee rustige slaapkamers en twee badkamers, allebei met een douche. Op het overdekte terras zit je lekker in de zon, met stoelen, een tafeltje en uitzicht over de golfbaan, de bergen en in de verte de zee.</p>
 </div>
 <div style="display:flex;gap:10px">
 <button id="sprev" class="ar off" aria-label="Vorige foto" aria-disabled="true"><svg viewBox="0 0 24 24"><path d="M20 12H4M10 6l-6 6 6 6"/></svg></button>
@@ -134,27 +136,27 @@ a{color:#26231E}a:hover{color:#7A5B26}
 </div>
 <div id="gtrack" class="trk">
 
+<div class="slide"><img class="ph" style="height:100%" src="fotos/slider-06.jpg" alt="Woonkamer met zithoek en uitzicht"></div>
+
+<div class="slide"><img class="ph" style="height:100%" src="fotos/slider-07.jpg" alt="Zithoek met uitzicht op het terras"></div>
+
+<div class="slide"><img class="ph" style="height:100%" src="fotos/slider-08.jpg" alt="Ruime woonkamer"></div>
+
+<div class="slide"><img class="ph" style="height:100%" src="fotos/slider-09.jpg" alt="Eethoek met uitzicht"></div>
+
+<div class="slide"><img class="ph" style="height:100%" src="fotos/slider-10.jpg" alt="Eettafel met uitzicht"></div>
+
+<div class="slide"><img class="ph" style="height:100%" src="fotos/slider-11.jpg" alt="Werkhoek bij het raam"></div>
+
 <div class="slide"><img class="ph" style="height:100%" src="fotos/slider-01.jpg" alt="Terras met stoelen en uitzicht op zee"></div>
 
-<div class="slide"><img class="ph" style="height:100%" src="fotos/slider-02.jpg" alt="Glazen terras met eettafel en palmen"></div>
+<div class="slide"><img class="ph" style="height:100%" src="fotos/slider-02.jpg" alt="Overdekt terras met eettafel en palmen"></div>
 
 <div class="slide"><img class="ph" style="height:100%" src="fotos/slider-03.jpg" alt="Loungehoek op het terras"></div>
 
 <div class="slide"><img class="ph" style="height:100%" src="fotos/slider-04.jpg" alt="Eettafel op het terras"></div>
 
 <div class="slide"><img class="ph" style="height:100%" src="fotos/slider-05.jpg" alt="Terras met ligstoelen"></div>
-
-<div class="slide"><img class="ph" style="height:100%" src="fotos/slider-06.jpg" alt="Woonkamer met zithoek en uitzicht"></div>
-
-<div class="slide"><img class="ph" style="height:100%" src="fotos/slider-07.jpg" alt="Zithoek met glazen terras"></div>
-
-<div class="slide"><img class="ph" style="height:100%" src="fotos/slider-08.jpg" alt="Ruime woonkamer"></div>
-
-<div class="slide"><img class="ph" style="height:100%" src="fotos/slider-09.jpg" alt="Eethoek op het glazen terras"></div>
-
-<div class="slide"><img class="ph" style="height:100%" src="fotos/slider-10.jpg" alt="Eettafel met uitzicht"></div>
-
-<div class="slide"><img class="ph" style="height:100%" src="fotos/slider-11.jpg" alt="Werkhoek bij het raam"></div>
 
 <div class="slide"><img class="ph" style="height:100%" src="fotos/slider-12.jpg" alt="Keuken"></div>
 
@@ -187,35 +189,35 @@ a{color:#26231E}a:hover{color:#7A5B26}
 <div>
 <img class="card-img" src="fotos/omgeving-stranden.jpg" alt="Strand van Marbella met helder water en bergen" style="object-position:center 0%">
 <div class="card-t">Stranden</div>
-<p class="it">Onze favoriet is <b>Bounty Beach</b> in Marbella: een zandstrand met bedjes, lekker eten en het is er altijd rustig. Parkeren kan voor maximaal €3 per dag bij Mediterráneo Park. Je huurt er een bedje, of neemt zelf stoeltjes en een parasol mee. Ernaast ligt <b>La Dolce Vita</b>, ook een leuke tent, al is de zee hier wat steniger.</p>
-<p class="it">Dichterbij ligt <b>Puerto Banús</b>. In de eerste baai naast de haven staan palmen, het water is ondiep voor de kinderen en je ziet de boten in en uit de haven varen. Er is een klein barretje, La Siesta, en ook de andere baaitjes zijn prima.</p>
+<p class="it">Onze favoriet is <a class="lk" href="https://www.google.com/maps/search/?api=1&amp;query=Bounty%20Beach%20Marbella" target="_blank" rel="noopener">Bounty Beach</a> in Marbella: een zandstrand met bedjes, lekker eten en het is er altijd rustig. Parkeren kan voor maximaal €3 per dag bij Mediterráneo Park. Je huurt er een bedje, of neemt zelf stoeltjes en een parasol mee. Ernaast ligt <a class="lk" href="https://www.google.com/maps/search/?api=1&amp;query=La%20Dolce%20Vita%20Beach%20Marbella" target="_blank" rel="noopener">La Dolce Vita</a>, ook een leuke tent, al is de zee hier wat steniger.</p>
+<p class="it">Dichterbij ligt <a class="lk" href="https://www.google.com/maps/search/?api=1&amp;query=Puerto%20Ban%C3%BAs%20Marbella" target="_blank" rel="noopener">Puerto Banús</a>. In de eerste baai naast de haven staan palmen, het water is ondiep voor de kinderen en je ziet de boten in en uit de haven varen. Er is een klein barretje, La Siesta, en ook de andere baaitjes zijn prima.</p>
 </div>
 <div>
 <img class="card-img" src="fotos/omgeving-marbella.jpg" alt="Tapas in Marbella">
 <div class="card-t">Marbella &amp; Estepona</div>
-<p class="it">Voor tapas in Marbella zijn <b>El Patio Antiguo</b> en <b>MIA Cafe</b> (ook een bar) leuk. <b>Bodegas La Venencia</b> is goedkoop en heerlijk, met biertjes buiten aan de ronde tafels en biervaten. <b>La Tasca de Santi</b> heeft goedkope tapas in het oude centrum, aan een klein gezellig pleintje.</p>
-<p class="it">In Estepona lunch je lekker bij de haven, bij <b>Umami22</b>.</p>
+<p class="it">Voor tapas in Marbella zijn <a class="lk" href="https://www.google.com/maps/search/?api=1&amp;query=El%20Patio%20Antiguo%20Marbella" target="_blank" rel="noopener">El Patio Antiguo</a> en <a class="lk" href="https://www.google.com/maps/search/?api=1&amp;query=MIA%20Cafe%20Marbella" target="_blank" rel="noopener">MIA Cafe</a> (ook een bar) leuk. <a class="lk" href="https://www.google.com/maps/search/?api=1&amp;query=Bodegas%20La%20Venencia%20Marbella" target="_blank" rel="noopener">Bodegas La Venencia</a> is goedkoop en heerlijk, met biertjes buiten aan de ronde tafels en biervaten. <a class="lk" href="https://www.google.com/maps/search/?api=1&amp;query=La%20Tasca%20de%20Santi%20Marbella" target="_blank" rel="noopener">La Tasca de Santi</a> heeft goedkope tapas in het oude centrum, aan een klein gezellig pleintje.</p>
+<p class="it">In Estepona lunch je lekker bij de haven, bij <a class="lk" href="https://www.google.com/maps/search/?api=1&amp;query=Umami22%20Estepona" target="_blank" rel="noopener">Umami22</a>.</p>
 </div>
 <div>
 <img class="card-img" src="fotos/omgeving-san-pedro.jpg" alt="Winkelstraat in San Pedro">
 <div class="card-t">San Pedro</div>
-<p class="it">Dichtbij huis vind je <b>El Buchito</b>, een eenvoudige en heerlijke tapasbar. Voor koffie is <b>Easy Beans Coffee</b> een perfecte stop, en wie net iets meer uit eten wil, kan terecht bij <b>Tanino</b>.</p>
-<p class="it">Het strand van San Pedro, <b>Playa San Pedro</b>, ligt lekker dichtbij en heeft leuke nieuwe tentjes. Het is wel een pittig kiezelstrand.</p>
+<p class="it">Dichtbij huis vind je <a class="lk" href="https://www.google.com/maps/search/?api=1&amp;query=El%20Buchito%20San%20Pedro%20de%20Alc%C3%A1ntara" target="_blank" rel="noopener">El Buchito</a>, een eenvoudige en heerlijke tapasbar. Ook <a class="lk" href="https://www.google.com/maps/search/?api=1&amp;query=Tapas%20bar%20Jannes%20San%20Pedro%20de%20Alc%C3%A1ntara" target="_blank" rel="noopener">Tapas bar Jannes</a> en <a class="lk" href="https://www.google.com/maps/search/?api=1&amp;query=Bar%20Bistro%20El%20Vecino%20San%20Pedro%20de%20Alc%C3%A1ntara" target="_blank" rel="noopener">Bar Bistro El Vecino</a> zijn leuke adresjes in de buurt. Voor koffie is <a class="lk" href="https://www.google.com/maps/search/?api=1&amp;query=Easy%20Beans%20Coffee%20San%20Pedro%20de%20Alc%C3%A1ntara" target="_blank" rel="noopener">Easy Beans Coffee</a> een perfecte stop, en wie net iets meer uit eten wil, kan terecht bij <a class="lk" href="https://www.google.com/maps/search/?api=1&amp;query=Tanino%20San%20Pedro%20de%20Alc%C3%A1ntara" target="_blank" rel="noopener">Tanino</a>.</p>
+<p class="it">Het strand van San Pedro, <a class="lk" href="https://www.google.com/maps/search/?api=1&amp;query=Playa%20San%20Pedro%20de%20Alc%C3%A1ntara" target="_blank" rel="noopener">Playa San Pedro</a>, ligt lekker dichtbij en heeft leuke nieuwe tentjes. Het is wel een pittig kiezelstrand.</p>
 </div>
 <div>
 <img class="card-img" src="fotos/omgeving-activiteiten.jpg" alt="Dolfijnen tijdens een boottocht">
 <div class="card-t">Activiteiten</div>
-<p class="it">Vanuit Estepona vaar je met <b>Mobydick</b> op een boottocht van 2 uur, 4 uur of een hele dag. Verder kun je golfen of waterskiën, en neem vooral een luchtbed mee naar het strand.</p>
+<p class="it">Vanuit Estepona vaar je met <a class="lk" href="https://www.google.com/maps/search/?api=1&amp;query=Mobydick%20Estepona" target="_blank" rel="noopener">Mobydick</a> op een boottocht van 2 uur, 4 uur of een hele dag. Verder kun je golfen of waterskiën, en neem vooral een luchtbed mee naar het strand.</p>
 </div>
 <div>
 <img class="card-img" src="fotos/omgeving-ronda.jpg" alt="Uitzicht bij de kloof van Ronda">
 <div class="card-t">Ronda</div>
-<p class="it"><b>Ronda</b> is een van de bekendste witte dorpjes in de bergen, met een diepe kloof midden in het stadje. Het is een mooi dagje uit: wandel wat rond en drink een biertje op een terras. Onze tapastip is <b>Carrera Oficial</b>.</p>
+<p class="it"><a class="lk" href="https://www.google.com/maps/search/?api=1&amp;query=Ronda%20M%C3%A1laga" target="_blank" rel="noopener">Ronda</a> is een van de bekendste witte dorpjes in de bergen, met een diepe kloof midden in het stadje. Het is een mooi dagje uit: wandel wat rond en drink een biertje op een terras. Onze tapastip is <a class="lk" href="https://www.google.com/maps/search/?api=1&amp;query=Carrera%20Oficial%20Ronda" target="_blank" rel="noopener">Carrera Oficial</a>.</p>
 </div>
 <div>
 <img class="card-img" src="fotos/omgeving-torcal.jpg" alt="Rotsen in het Torcal de Antequera">
 <div class="card-t">Torcal de Antequera</div>
-<p class="it">Het <b>Torcal de Antequera</b> is een natuurgebied in de bergen met bijzondere kalkstenen rotsen. Je kiest zelf tussen een wandeling van 45 minuten of van 2 uur, en het is een mooie dagtocht door de bergen.</p>
+<p class="it">Het <a class="lk" href="https://www.google.com/maps/search/?api=1&amp;query=El%20Torcal%20de%20Antequera" target="_blank" rel="noopener">Torcal de Antequera</a> is een natuurgebied in de bergen met bijzondere kalkstenen rotsen. Je kiest zelf tussen een wandeling van 45 minuten of van 2 uur, en het is een mooie dagtocht door de bergen.</p>
 </div>
 </div>
 </div>
@@ -227,7 +229,7 @@ a{color:#26231E}a:hover{color:#7A5B26}
 <details class="qa" style="border-top:1px solid #E6DAC8"><summary>Waar ligt het appartement?</summary><p>In San Pedro de Alcántara, net voorbij Marbella en Puerto Banús en vlak bij Estepona. Het strand, het oude centrum van Marbella en de bergen met hun witte dorpjes, zoals Ronda, liggen binnen handbereik. Puerto Banús is ongeveer 10 minuten rijden, Marbella en Estepona ongeveer 15.</p></details>
 <details class="qa"><summary>Hoe kom ik er vanaf Málaga Airport?</summary><p>Met de auto ongeveer 45 tot 50 minuten. Een huurauto is handig, onze tip is Malaga Cars of Sunnycars. Boek vooraf en check de verzekering en het eigen risico.</p></details>
 <details class="qa"><summary>Heb ik een auto nodig?</summary><p>Voor de stranden en dorpjes buiten San Pedro, zoals Bounty Beach in Marbella of Ronda, is een auto handig.</p></details>
-<details class="qa"><summary>Is er parkeergelegenheid?</summary><p>Ja, parkeren bij het complex is gratis.</p></details>
+<details class="qa"><summary>Is er parkeergelegenheid?</summary><p>Ja, parkeren bij het complex is gratis, op een afgesloten terrein.</p></details>
 <details class="qa"><summary>Hoeveel personen kunnen er verblijven?</summary><p>Het appartement is geschikt voor 4 tot 6 personen: er zijn twee slaapkamers en in de woonkamer staat een slaapbank.</p></details>
 <details class="qa"><summary>Zijn er wifi, airco en verwarming?</summary><p>Ja. Er is wifi en airco in de woonkamer. Voor in de winter is er verwarming en een openhaard. Er is ook Nederlandse tv.</p></details>
 <details class="qa"><summary>Hoe neem ik contact op?</summary><p>Mail of bel Waldo &amp; Karin, de gegevens staan onderaan deze pagina. Zij denken graag met je mee.</p></details>
